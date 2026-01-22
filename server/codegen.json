@@ -10,7 +10,7 @@
               "Company": "../db/types#CompanyEntity",
               "Job": "../db/types#JobEntity"
           },
-          "skipTypeName": true,
+          "skipTypename": true,
           "useIndexSignature": true
           }
 
